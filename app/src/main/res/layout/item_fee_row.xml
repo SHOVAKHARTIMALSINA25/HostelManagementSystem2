@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:layout_marginHorizontal="2dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="#1E293B"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/viewStatusIndicator"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="#4CAF50"/> <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_toEndOf="@id/viewStatusIndicator"
+        android:layout_marginStart="12dp"
+        android:layout_toStartOf="@id/tvFeeAmount">
+
+        <TextView
+            android:id="@+id/tvFeeStudentName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Name"
+            android:textColor="#FFFFFF" android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvFeeRoomMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Room Meta"
+            android:textColor="#94A3B8" android:textSize="12sp"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvFeeAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="₹0,000"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvFeeStatusChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvFeeAmount"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="6dp"
+            android:text="Paid"
+            android:textSize="11sp"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:textStyle="bold"/>
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#334155"
+        android:layout_marginVertical="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/lbl_month"
+                android:textColor="#94A3B8"
+                android:textSize="12sp"/>
+            <TextView
+                android:id="@+id/tvFeePeriodMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="June 2026"
+                android:textColor="#F1F5F9"
+                android:textSize="12sp"
+                android:gravity="end"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/lbl_due_date"
+                android:textColor="#94A3B8"
+                android:textSize="12sp"/>
+            <TextView
+                android:id="@+id/tvFeeDueDateMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2026-06-05"
+                android:textColor="#F1F5F9"
+                android:textSize="12sp"
+                android:gravity="end"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutPaidOnRowLine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/lbl_paid_on"
+                android:textColor="#94A3B8"
+                android:textSize="12sp"/>
+            <TextView
+                android:id="@+id/tvFeePaidOnMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2026-06-03"
+                android:textColor="#10B981" android:textSize="12sp"
+                android:gravity="end"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMarkAsPaidAction"
+        style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="@string/btn_mark_as_paid"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2962FF"
+        android:textSize="13sp"
+        android:textAllCaps="false"
+        app:cornerRadius="6dp"/>
+</LinearLayout>
+</androidx.cardview.widget.CardView>

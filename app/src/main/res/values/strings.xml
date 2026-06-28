@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hostel Management System</string>
+
+    <string name="title_messages">Messages</string>
+    <string name="text_unread_count">2 unread</string>
+    <string name="hint_search_conversations">Search conversations…</string>
+
+    <string name="title_complaints">Complaints</string>
+    <string name="text_pending_count">3 pending</string>
+    <string name="hint_search_complaints">Search complaints…</string>
+    <string name="tab_all">All</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_resolved">Resolved</string>
+
+    <string name="title_fee_management">Fee Management</string>
+    <string name="subtitle_track_payments">Track payments</string>
+    <string name="label_total_paid">Total Paid</string>
+    <string name="label_total_unpaid">Total Unpaid</string>
+    <string name="hint_search_fee">Search by name, room…</string>
+    <string name="tab_paid">Paid</string>
+    <string name="tab_unpaid">Unpaid</string>
+    <string name="lbl_amount">Amount:</string>
+    <string name="lbl_month">Month:</string>
+    <string name="lbl_due_date">Due Date:</string>
+    <string name="lbl_paid_on">Paid On:</string>
+    <string name="btn_mark_as_paid">Mark as Paid</string>
+
+    <string name="title_guest_list">Guest List</string>
+    <string name="text_active_residents">Active Residents</string>
+    <string name="hint_search_guest">Search by name, room number...</string>
+    <string name="desc_guest_avatar">Guest Profile Icon</string>
+    <string name="mock_guest_name">Resident Name</string>
+    <string name="mock_guest_room">Room No: --</string>
+    <string name="status_active">Active</string>
+    <string name="btn_view_details">View Details</string>
+    <string name="btn_check_out">Check Out</string>
+
+    <string name="title_notices">Notices</string>
+    <string name="hint_search_notices">Search notices…</string>
+    <string name="desc_notice_icon">Notice Type Icon</string>
+    <string name="btn_view_full_notice">View Full Notice</string>
+
+    <string name="format_published_count">%1$d published</string>
+    <string name="format_views_count">👁️ %1$s views</string>
+    <string name="format_timestamp">📅 %1$s</string>
+    <string name="title_room_management">Room Management</string>
+    <string name="text_total_rooms">Total Rooms</string>
+    <string name="filter_all">All</string>
+    <string name="filter_vacant">Vacant</string>
+    <string name="filter_occupied">Occupied</string>
+    <string name="npr_32000">NPR 32,000</string>
+    <string name="npr_18000">NPR 18,000</string>
+    <string name="greeting">Namaste, Rajesh Kumar</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="my_booking_requests">My Booking Requests</string>
+    <string name="stat_active">Active\n2</string>
+    <string name="stat_pending">Pending\n1</string>
+    <string name="stat_saved">Saved\n8</string>
+    <string name="label_search">Search Hostels</string>
+    <string name="label_bookings">My Bookings</string>
+    <string name="label_messages">Messages</string>
+    <string name="label_profile">My Profile</string>
+    <string name="status_label">Status: %1$s</string>
+    <string name="date_label">Date: %1$s</string>
+
+    <string name="login_welcome_back">Welcome Back</string>
+    <string name="login_username_hint">Username</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_btn_text">LOGIN</string>
+    <string name="login_register_text">New user? Create account</string>
+
+</resources>

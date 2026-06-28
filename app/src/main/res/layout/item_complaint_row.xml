@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="#1E293B"> <androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <View
+        android:id="@+id/viewStatusIndicator"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:background="@android:drawable/presence_online"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/tvComplaintDescription"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/tvComplaintTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Bathroom cleaning issue"
+        android:textColor="#FFFFFF" android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        app:layout_constraintStart_toEndOf="@id/viewStatusIndicator"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/badgePriority" />
+
+    <TextView
+        android:id="@+id/tvComplaintUserMeta"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Priya Sharma - Room 201"
+        android:textColor="#94A3B8" android:textSize="12sp"
+        android:layout_marginTop="2dp"
+        app:layout_constraintStart_toStartOf="@id/tvComplaintTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvComplaintTitle"
+        app:layout_constraintEnd_toStartOf="@id/badgePriority" />
+
+    <TextView
+        android:id="@+id/badgePriority"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="medium"
+        android:background="#2A2F35" android:textColor="#FFB300" android:textSize="11sp"
+        android:textStyle="bold"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvComplaintDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="The common bathroom on the 2nd floor needs better cleaning."
+        android:textColor="#F1F5F9" android:textSize="13sp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvComplaintUserMeta" />
+
+    <TextView
+        android:id="@+id/badgeCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cleanliness"
+        android:background="#1E2E4A" android:textColor="#3D7EFF" android:textSize="11sp"
+        android:textStyle="bold"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp"
+        android:layout_marginTop="14dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvComplaintDescription"
+        app:layout_constraintBottom_toTopOf="@id/tvSubmissionDate" />
+
+    <TextView
+        android:id="@+id/badgeStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="resolved"
+        android:background="#16382C" android:textColor="#10B981" android:textSize="11sp"
+        android:textStyle="bold"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp"
+        android:layout_marginStart="8dp"
+        app:layout_constraintStart_toEndOf="@id/badgeCategory"
+        app:layout_constraintTop_toTopOf="@id/badgeCategory" />
+
+    <TextView
+        android:id="@+id/tvSubmissionDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submitted: 2026-05-30"
+        android:textColor="#64748B" android:textSize="11sp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/badgeCategory"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

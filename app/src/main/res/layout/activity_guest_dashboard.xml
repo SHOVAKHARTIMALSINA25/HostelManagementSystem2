@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1B2A"
+    android:fitsSystemWindows="true">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:fitsSystemWindows="true"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_navigation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="32dp"
+            android:paddingBottom="20dp">
+
+            <TextView
+                android:id="@+id/tvGuestGreeting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Namaste, User"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Find your perfect stay"
+                android:textColor="#B0BEC5"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/btnSearch"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="24dp"
+                app:cardCornerRadius="16dp"
+                app:cardBackgroundColor="#1976D2"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <ImageView android:layout_width="32dp" android:layout_height="32dp" android:src="@android:drawable/ic_menu_search" app:tint="#FFFFFF" android:contentDescription="Search Icon" />
+                    <TextView android:text="Search Nearby Hostels" android:textColor="#FFFFFF" android:textStyle="bold" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Guest Services"
+                android:layout_marginTop="32dp"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"/>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:layout_marginTop="12dp"
+                android:useDefaultMargins="true">
+
+                <androidx.cardview.widget.CardView android:id="@+id/btnBookings" android:layout_width="0dp" android:layout_height="100dp" android:layout_rowWeight="1" android:layout_columnWeight="1" app:cardCornerRadius="12dp" app:cardBackgroundColor="#162235" android:clickable="true" android:focusable="true"><LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical"><ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_menu_agenda" app:tint="#3D7EFF" android:contentDescription="Bookings Icon" /><TextView android:text="My Bookings" android:textColor="#FFFFFF" android:textSize="12sp" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/></LinearLayout></androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@+id/btnMessages" android:layout_width="0dp" android:layout_height="100dp" android:layout_rowWeight="1" android:layout_columnWeight="1" app:cardCornerRadius="12dp" app:cardBackgroundColor="#162235" android:clickable="true" android:focusable="true"><LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical"><ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_menu_send" app:tint="#3D7EFF" android:contentDescription="Chat Icon" /><TextView android:text="Chat" android:textColor="#FFFFFF" android:textSize="12sp" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/></LinearLayout></androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@+id/btnGuestComplaints" android:layout_width="0dp" android:layout_height="100dp" android:layout_rowWeight="1" android:layout_columnWeight="1" app:cardCornerRadius="12dp" app:cardBackgroundColor="#162235" android:clickable="true" android:focusable="true"><LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical"><ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_menu_help" app:tint="#3D7EFF" android:contentDescription="Complaints Icon" /><TextView android:text="Complaints" android:textColor="#FFFFFF" android:textSize="12sp" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/></LinearLayout></androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView android:id="@+id/btnProfile" android:layout_width="0dp" android:layout_height="100dp" android:layout_rowWeight="1" android:layout_columnWeight="1" app:cardCornerRadius="12dp" app:cardBackgroundColor="#162235" android:clickable="true" android:focusable="true"><LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical"><ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@android:drawable/ic_menu_myplaces" app:tint="#3D7EFF" android:contentDescription="Profile Icon" /><TextView android:text="Profile" android:textColor="#FFFFFF" android:textSize="12sp" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/></LinearLayout></androidx.cardview.widget.CardView>
+            </GridLayout>
+
+            <TextView android:text="Recent Notices" android:layout_marginTop="32dp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:textColor="#FFFFFF"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvMyBookings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1B263B"
+        app:itemIconTint="#FFFFFF"
+        app:itemTextColor="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:menu="@menu/menu_guest_bottom" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

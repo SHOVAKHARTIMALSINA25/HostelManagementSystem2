@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.hostelmanagementsystem">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HostelManagementSystem"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".view.owner.GuestHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.CheckInFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.ComplaintActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.HostelDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.ChatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.MyBookingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.SearchHostelActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.guest.GuestDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.NoticeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.MessagesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.ComplaintsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.GuestListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.CheckInGuestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.BookingRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.RoomManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.owner.OwnerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.auth.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".view.owner.FeeManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.auth.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.auth.RegisterActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
